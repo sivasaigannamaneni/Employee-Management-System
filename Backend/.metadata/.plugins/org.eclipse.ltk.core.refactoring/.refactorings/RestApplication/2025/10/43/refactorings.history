@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;HomeClass.java&apos; to &apos;RestApplication-1/src/main/java/com.example.docker&apos;&#x0D;&#x0A;- Original project: &apos;RestApplication&apos;&#x0D;&#x0A;- Destination element: &apos;RestApplication-1/src/main/java/com.example.docker&apos;&#x0D;&#x0A;- Original element: &apos;com.example.docker.HomeClass.java&apos;" description="Copy compilation unit" destination="=RestApplication-1/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.docker" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.docker{HomeClass.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1761244348206" units="1" version="1.0"/>
+</session>
